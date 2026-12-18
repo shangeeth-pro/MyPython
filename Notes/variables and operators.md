@@ -20,16 +20,10 @@ age = 20
 x = x + 5  #means x is now replaced by x+5
 print(x)         
 
-Priority	Operator	 Meaning
-1	          ()	     Parentheses
-2	          **	     Exponentiation (power)
-3	          +x, -x	 Unary plus and minus
-4	       *, /, //, %	 Multiplication, division, floor division, modulus (Left to right)
-5	           +, -	     Addition and subtraction (Left to right)
-6	    <,>,<=,>=,==,!=	 Comparisons
-7	          not	     Logical NOT
-8	          and	     Logical AND
-9	          or	     Logical OR
+
+<img width="1117" height="656" alt="Screenshot 2026-12-02 020505" src="https://github.com/user-attachments/assets/f19b7d0a-80be-401c-a40b-9557c02e043f" />
+
+
 
         
 10/3 = 3.3333...
@@ -89,5 +83,16 @@ Integer / integer = integer
 In Python 3.x
 Integer / integer = float
 8/3 = 2.666666
+
+<img width="1435" height="650" alt="Screenshot 2026-12-02 020441" src="https://github.com/user-attachments/assets/463ffac4-0c70-4df0-b6bf-92d5691fd0ac" />
+<img width="1227" height="628" alt="Screenshot 2026-12-02 020418" src="https://github.com/user-attachments/assets/0b1024c6-7b9c-4e15-8897-6cbd3d5e660d" />
+<img width="1057" height="633" alt="Screenshot 2026-12-02 020401" src="https://github.com/user-attachments/assets/f44b878b-8e5a-4cb7-82fb-b02c71596557" />
+<img width="1042" height="600" alt="Screenshot 2026-12-02 020324" src="https://github.com/user-attachments/assets/d6e9485c-4dd1-4f2c-9017-56b723eca083" />
+<img width="1097" height="668" alt="Screenshot 2026-12-02 020341" src="https://github.com/user-attachments/assets/87f00c4c-a042-4657-b854-0bad010a420e" />
+<img width="1517" height="652" alt="Screenshot 2026-12-02 020233" src="https://github.com/user-attachments/assets/fd4a647d-9aa8-4920-8d1d-5b311adb1162" />
+
+
+
+
 
 
