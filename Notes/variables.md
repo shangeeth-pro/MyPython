@@ -31,10 +31,12 @@ Priority	Operator	 Meaning
 8	          and	     Logical AND
 9	          or	     Logical OR
 
-        Output
-10/3	3.3333...
-10//3	3
-10%3    1
+        
+10/3 = 3.3333...
+
+10//3 =	3
+
+10%3 = 1
 
 Which of the following is a valid arithmetic expression in Python?
 1. 5(6+3)
@@ -57,6 +59,7 @@ Here the weight which is assigned a float value will be turned to an integer. Th
 In Python, complex number literals use j (or J) as the suffix for the imaginary part rather than i (which is common in mathematics) 
 
 50/5 = 10.0 not 10
+
 9//2 = 4 not 4.0
 
 What will be the output of the program below?
@@ -78,11 +81,13 @@ Because "10.5" is enclosed in quotation marks ("..."), Python treats it as a str
 51//5=10
 
 Difference between Python versions:
+
 In Python 2.x
 Integer / integer = integer
-8/3  2
+8/3 = 2
+
 In Python 3.x
 Integer / integer = float
-8/3  2.666666
+8/3 = 2.666666
 
 
