@@ -128,6 +128,9 @@ while len(Words) > 0 :
 You scored {Points(guess)} points ''')
         Words.pop(guess)
 
+#.clear removes all keys in dictionary
+Words.clear()
+
 ```
 
 
