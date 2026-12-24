@@ -131,6 +131,41 @@ You scored {Points(guess)} points ''')
 #.clear() removes all keys in dictionary
 Words.clear()
 
+#.items
+student = {
+    "name": "Steve",
+    "age": 20,
+    "course": "Computer Science"
+}
+
+print(student.items())
+#dict_items([
+#    ('name', 'Steve'),
+#    ('age', 20),
+#    ('course', 'Computer Science')
+
+Each key-value pair is returned as a tuple.
+
+for x, y in student.items():
+    print(x, y)
+    
+#name Steve
+#age 20
+#course Computer Science
+
+marks = {
+    "Steve": 85,
+    "John": 72,
+    "David": 91
+}
+
+for name, mark in marks.items():
+    print(f"{name} scored {mark} marks")
+    
+'''Steve scored 85 marks
+John scored 72 marks
+David scored 91 marks'''
+
 ```
 
 
