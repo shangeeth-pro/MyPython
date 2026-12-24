@@ -46,5 +46,52 @@ students = [
     {"name": "Draco", "house": "Slytherin", "patronus": None} ]
  
  #list of multiple dictonaries
+
+ #More on dictionaries
+
+marks = {
+    "Steve": 85,
+    "John": 72,
+    "David": 91
+}
+
+name = input("Enter student name: ")
+
+print(marks.get(name, "Student not found"))
 ```
+If the user enters Steve:
+85
+
+If the user enters Alex:
+Student not found
+ 
+You can add or modify several key-value pairs using a single .update().
+
+```
+
+student = {
+    "name": "Steve",
+    "age": 20
+}
+
+student.update({
+    "age": 21,
+    "course": "Computer Science",
+    "grade": "A"
+})
+
+print(student)
+
+
+#Another way to use .update()
+student = {
+    "name": "Steve",
+    "age": 20
+}
+
+student.update(age=21, grade="A")
+
+```
+
+
 
