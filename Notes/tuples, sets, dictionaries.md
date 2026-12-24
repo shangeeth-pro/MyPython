@@ -67,7 +67,7 @@ Student not found
  
 You can add or modify several key-value pairs using a single .update().
 
-```
+``` python
 
 student = {
     "name": "Steve",
