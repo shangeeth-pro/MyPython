@@ -91,6 +91,43 @@ student = {
 
 student.update(age=21, grade="A")
 
+#.keys()
+student = {
+    "name": "Steve",
+    "age": 20,
+    "course": "Computer Science"
+}
+
+print(student.keys())
+#dict_keys(['name', 'age', 'course'])
+
+for x in student.keys():
+    print(x)
+#name
+#age
+#course
+
+if "name" in student.keys():
+    print("Key exists")
+else:
+    print("Key doesn't exist")
+
+#.pop function
+Words={"PAIR" : 4, "HAIR" : 4, "CHAIR" : 5}
+
+def Points(guess) :
+    return Words[guess]
+
+while len(Words) > 0 :
+    print(f"{len(Words)} words left")
+    guess = input('Enter your guess')
+    
+    if guess in Words.keys() :
+        
+        print(f''' Good job! 
+You scored {Points(guess)} points ''')
+        Words.pop(guess)
+
 ```
 
 
