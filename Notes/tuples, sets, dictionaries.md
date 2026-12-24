@@ -112,7 +112,7 @@ if "name" in student.keys():
 else:
     print("Key doesn't exist")
 
-#.pop function is used to remove a key from dictonary
+#.pop() function is used to remove a key from dictonary
 Words={"PAIR" : 4, "HAIR" : 4, "CHAIR" : 5}
 
 def Points(guess) :
@@ -128,7 +128,7 @@ while len(Words) > 0 :
 You scored {Points(guess)} points ''')
         Words.pop(guess)
 
-#.clear removes all keys in dictionary
+#.clear() removes all keys in dictionary
 Words.clear()
 
 ```
