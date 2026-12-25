@@ -208,6 +208,8 @@ def get_int():
 - `break` terminates the loop but allows the function to continue executing.
 - `return` immediately terminates the function and sends a value back to the caller.
 
+The important thing is that return terminates the entire function, not just the loop.
+
 ### Third approach – Shorter implementation
 
 We can simplify the function further:
