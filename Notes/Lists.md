@@ -93,6 +93,13 @@ print(a+y)
 
 print(5 in a) #True
 
+#.pop() removes last element from list
+a.pop()
+print(a)
+#.clear() removes all elements in list
+a.clear()
+print(a)
+
 ```
 <img width="970" height="527" alt="Screenshot 2026-12-11 192954" src="https://github.com/user-attachments/assets/8bf24f6c-712f-48b9-a1e0-2b58ef5f1919" />
 
