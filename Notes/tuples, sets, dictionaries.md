@@ -565,6 +565,222 @@ print(Words)
 # {}
 ```
 
-### The `.items()` method
+The .items() method
 
-Returns all key-value pairs
+Returns all key-value pairs in a dictionary.
+
+student = {
+    "name": "Steve",
+    "age": 20,
+    "course": "Computer Science"
+}
+
+print(student.items())
+
+Output:
+
+dict_items([
+    ('name', 'Steve'),
+    ('age', 20),
+    ('course', 'Computer Science')
+])
+
+Important: Each key-value pair is returned as a tuple.
+
+We can use two variables in a for loop to access the key and value separately.
+
+for x, y in student.items():
+    print(x, y)
+
+Output:
+
+name Steve
+age 20
+course Computer Science
+
+Iterating through keys and values together
+
+marks = {
+    "Steve": 85,
+    "John": 72,
+    "David": 91
+}
+
+for name, mark in marks.items():
+    print(f"{name} scored {mark} marks")
+
+Output:
+
+Steve scored 85 marks
+John scored 72 marks
+David scored 91 marks
+
+5. Quick Revision
+
+Tuple
+
+Feature
+
+Description
+
+Mutable?
+
+No
+
+Ordered?
+
+Yes
+
+Duplicates?
+
+Allowed
+
+Syntax
+
+()
+
+Access
+
+Index
+
+Main methods
+
+count(), index()
+
+Set
+
+Feature
+
+Description
+
+Mutable?
+
+Yes
+
+Ordered?
+
+No
+
+Duplicates?
+
+Not allowed
+
+Syntax
+
+{}
+
+Access
+
+No indexing
+
+Main methods
+
+add(), update(), remove(), discard(), clear()
+
+Dictionary
+
+Feature
+
+Description
+
+Mutable?
+
+Yes
+
+Ordered?
+
+Yes, in modern Python
+
+Keys
+
+Must be unique
+
+Values
+
+Can be duplicated
+
+Syntax
+
+{key: value}
+
+Access
+
+Keys
+
+Main methods
+
+get(), update(), keys(), items(), pop(), clear()
+
+Important differences to remember
+
+Operation
+
+List
+
+Tuple
+
+Set
+
+Dictionary
+
+Add an element
+
+append()
+
+Not directly
+
+add()
+
+Assign a new key
+
+Modify an element
+
+Yes
+
+No
+
+Yes, by removing/adding
+
+Yes
+
+Remove an element
+
+remove() / pop()
+
+Not directly
+
+remove() / discard()
+
+pop()
+
+Access by index
+
+Yes
+
+Yes
+
+No
+
+No
+
+Allow duplicates
+
+Yes
+
+Yes
+
+No
+
+Keys: No; Values: Yes
+
+Remember:
+
+List: Ordered and mutable.
+
+Tuple: Ordered and immutable.
+
+Set: Unordered and contains unique elements.
+
+Dictionary: Stores data as key-value pairs.
+
+
