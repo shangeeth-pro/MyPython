@@ -406,45 +406,6 @@ I am 20 years old.
 I am learning Python.
 ```
 
----
-
-## 9. Iterating Through Strings
-
-Since strings are iterable, we can use a `for` loop to access each character.
-
-```python
-word = "Python"
-
-for i in word:
-    print(i)
-```
-
-Output:
-
-```text
-P
-y
-t
-h
-o
-n
-```
-
-We can also iterate using indexes.
-
-```python
-word = "Python"
-
-for i in range(len(word)):
-    print(word[i])
-```
-
-- `len(word)` returns the number of characters.
-- `range(len(word))` generates the indexes.
-- `word[i]` accesses each character.
-
----
-
 ## 10. Useful String Operations
 
 ### len()
