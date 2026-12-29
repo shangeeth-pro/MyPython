@@ -157,6 +157,38 @@ If a `ValueError` occurs:
 4. The remaining statements inside the function are not executed.
 
 ---
+## Example
+```python
+distances = {
+    "Voyager 1": "163.0",
+    "Voyager 2": "136.0",
+    "Pioneer 10": "140.0",
+    "New Horizons": "unknown"
+}
+
+
+def main():
+    spacecraft = input("Enter a spacecraft: ")
+
+    try:
+        au = float(distances[spacecraft])
+
+    except KeyError:
+        print(f"'{spacecraft}' is not in dictionary")
+        return
+
+    except ValueError:
+        print(f"Can't convert '{distances[spacecraft]}' to a float")
+        return
+
+    print(f"{spacecraft} is {au} AU from Earth")
+
+
+main()
+```
+- except KeyError: Handles errors caused by missing dictionary keys.
+- except ValueError: Handles errors caused by inappropriate values.
+- return: Immediately exits the function(main)
 
 ## 4. Important Points to Remember
 
