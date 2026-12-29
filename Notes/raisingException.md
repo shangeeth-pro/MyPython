@@ -116,4 +116,68 @@ invalid literal for int() with base 10: 'abc'
 
 - `except ValueError as e` catches the `ValueError` exception.
 - `e` stores the exception message.
-- `print(e)` displays the message
+- `print(e)` displays the message without the traceback.
+
+**Important:** Both manually raised and automatically raised `ValueError` exceptions can be caught by the same `except` block.
+
+---
+
+## 3. Using `while`, `try-except` and `else`
+
+We can combine these concepts to repeatedly ask the user for input until a valid positive integer is entered.
+
+```python
+while True:
+    try:
+        x = int(input("Enter a positive number: "))
+
+        if x < 0:
+            raise ValueError
+
+    except ValueError:
+        print("Enter valid positive integer")
+
+    else:
+        break
+```
+
+### Case 1: Entering a negative number
+
+**Output:**
+```text
+Enter a positive number: -3
+Enter valid positive integer
+Enter a positive number:
+```
+
+### Case 2: Entering a non-integer value
+
+**Output:**
+```text
+Enter a positive number: abc
+Enter valid positive integer
+Enter a positive number:
+```
+
+### How does it work?
+
+1. `while True` creates an infinite loop.
+2. The `try` block attempts to convert the input into an integer.
+3. If the input is negative, `raise ValueError` manually raises an exception.
+4. If an exception occurs, the `except` block catches it and prints the error message.
+5. After handling the exception, the loop starts again.
+6. If no exception occurs, the `else` block is executed.
+7. `break` terminates the loop.
+
+### Important: The `else` block in exception handling
+
+The `else` block executes **only when the `try` block completes without raising an exception**.
+
+| Situation | Executed block |
+|---|---|
+| No exception occurs | `else` |
+| An exception occurs | `except` |
+
+In this example, `break` is placed inside `else` because we want to terminate the loop only when the input is valid.
+
+**Note:** To accept strictly positive integers, change `if x < 0` to `if x <= 0`, since zero is neither positive nor negative.
