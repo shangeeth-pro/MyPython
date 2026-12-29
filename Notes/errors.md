@@ -357,17 +357,6 @@ result = x + y
 print(result)
 ```
 
-### Important `pdb` Commands
-
-| Command | Function |
-|---|---|
-| `n` (next) | Execute the next line |
-| `s` (step) | Step into a function |
-| `c` (continue) | Continue execution until the next breakpoint |
-| `p variable` | Print the value of a variable |
-| `q` (quit) | Quit the debugger |
-| `l` (list) | Display surrounding lines of code |
-
 ### Debugging in VS Code
 
 VS Code also provides a graphical debugger (GUI).
