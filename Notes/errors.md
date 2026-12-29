@@ -328,6 +328,60 @@ number = get_int("Enter a number: ")
 - `except` → Handle an exception.
 - `else` → Execute if the operation succeeds.
 
+# Debugger (`pdb`)
+
+A **Debugger** is a tool that helps us investigate a program while it is running. It allows us to understand how the program executes and identify where something goes wrong.
+
+### What can a debugger do?
+- Execute a program one line at a time.
+- Check the values stored in variables.
+- Identify where something goes wrong.
+- Understand the flow of program execution.
+- Help us find and fix bugs.
+
+### Python Debugging Tool – `pdb`
+
+Python has a built-in debugging tool called **`pdb` (Python Debugger)**.
+
+We can use it to pause program execution and examine what is happening inside the program.
+
+```python
+import pdb
+
+x = 10
+y = 5
+
+pdb.set_trace()  # Execution pauses here
+
+result = x + y
+print(result)
+```
+
+### Important `pdb` Commands
+
+| Command | Function |
+|---|---|
+| `n` (next) | Execute the next line |
+| `s` (step) | Step into a function |
+| `c` (continue) | Continue execution until the next breakpoint |
+| `p variable` | Print the value of a variable |
+| `q` (quit) | Quit the debugger |
+| `l` (list) | Display surrounding lines of code |
+
+### Debugging in VS Code
+
+VS Code also provides a graphical debugger (GUI).
+
+It allows us to:
+- Set breakpoints at specific lines.
+- Execute code step by step.
+- Inspect variable values.
+- Follow the execution flow.
+
+### Important Note
+
+**Debugging is not just about fixing errors. It is about understanding why a program isn't behaving as expected.**
+
 ---
 
 ## Reference
